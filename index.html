@@ -14,40 +14,164 @@
     body {
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       background-color: #f0f4f8;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      min-height: 100vh;
       color: #333;
     }
 
-    .container {
-      background: white;
-      border-radius: 12px;
-      padding: 48px;
-      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.1);
-      text-align: center;
-      max-width: 480px;
-      width: 100%;
+    nav {
+      background-color: #2d6a4f;
+      padding: 16px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
     }
 
-    h1 {
-      font-size: 2.5rem;
+    nav .logo {
+      color: white;
+      font-size: 1.4rem;
+      font-weight: bold;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 24px;
+    }
+
+    nav ul li a {
+      color: #d8f3dc;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav ul li a:hover {
+      color: white;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 32px 48px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
       color: #2d6a4f;
       margin-bottom: 16px;
     }
 
-    p {
-      font-size: 1.1rem;
+    .hero p {
+      font-size: 1.2rem;
       color: #555;
-      line-height: 1.6;
+      max-width: 520px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    .section {
+      max-width: 800px;
+      margin: 0 auto 48px;
+      padding: 0 32px;
+    }
+
+    .section h2 {
+      font-size: 1.8rem;
+      color: #2d6a4f;
+      margin-bottom: 12px;
+      border-bottom: 2px solid #b7e4c7;
+      padding-bottom: 8px;
+    }
+
+    .section p {
+      font-size: 1rem;
+      color: #555;
+      line-height: 1.7;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 10px;
+      padding: 24px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .project-card h3 {
+      color: #2d6a4f;
+      margin-bottom: 8px;
+    }
+
+    .project-card p {
+      font-size: 0.9rem;
+      color: #777;
+    }
+
+    footer {
+      background-color: #2d6a4f;
+      color: #d8f3dc;
+      text-align: center;
+      padding: 24px 32px;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #b7e4c7;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    footer a:hover {
+      color: white;
     }
   </style>
 </head>
 <body>
-  <div class="container">
+
+  <nav>
+    <div class="logo">Brian's Page</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
     <h1>Hello, World!</h1>
-    <p>Welcome to Brian's test page.</p>
+    <p>Welcome to Brian's test page. Scroll down to learn more.</p>
   </div>
+
+  <div class="section" id="about">
+    <h2>About</h2>
+    <p>Hi, I'm Brian! I'm a developer exploring the world of code, tools, and automation. This page is a test project to try out GitHub workflows with Claude MCP — creating repos, pushing code, managing branches, and opening pull requests, all through conversation.</p>
+  </div>
+
+  <div class="section" id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Brians-test1</h3>
+        <p>This very page — a simple HTML project managed via Claude MCP and GitHub.</p>
+      </div>
+      <div class="project-card">
+        <h3>More coming soon</h3>
+        <p>Future projects will appear here as they are built and published.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer id="contact">
+    <p>Get in touch:
+      <a href="https://github.com/br111an" target="_blank">GitHub</a>
+    </p>
+    <p style="margin-top: 8px;">&copy; 2026 Brian</p>
+  </footer>
+
 </body>
 </html>
